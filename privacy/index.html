@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy | Cinny</title>
+  <meta name="description" content="How Cinny Web and Desktop use your information, what your Matrix server receives and how to control or delete your data.">
+  <link rel="icon" href="/assets/favicon.ico">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fff;
+      --text: #353535;
+      --heading: #161616;
+      --link: #354cc9;
+      --line: #dedede;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #191919;
+        --text: #d4d4d4;
+        --heading: #fff;
+        --link: #aabaff;
+        --line: #424242;
+      }
+    }
+    body {
+      max-width: 44rem;
+      margin: auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--paper);
+      color: var(--text);
+      font: 1.0625rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 1.25rem 0;
+    }
+    header { border-bottom: 1px solid var(--line); }
+    footer { border-top: 1px solid var(--line); margin-top: 2rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    header a {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--heading);
+      text-decoration: none;
+    }
+    h1, h2 { line-height: 1.2; color: var(--heading); }
+    h1 { margin: 2.5rem 0 1rem; font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -.04em; }
+    h2 { margin: 2.25rem 0 .75rem; font-size: 1.4rem; }
+    p, ul { margin: 0 0 1rem; }
+    ul { padding-left: 1.3rem; }
+    li + li { margin-top: .65rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; }
+    nav, header, footer { font-size: .9375rem; }
+    :target { scroll-margin-top: 1rem; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <a href="/"><img src="/assets/cinny.svg" alt="" width="28" height="28">Cinny</a>
+    <span>Last updated <time datetime="2027-01-01">1 January 2027</time></span>
+  </header>
+
+  <main>
+    <h1>Privacy policy</h1>
+    <p>This policy covers Cinny Web at <a href="https://app.cinny.in/">app.cinny.in</a> and the official Cinny Desktop apps for Windows, macOS and Linux. We are the Cinny team.</p>
+    <p>Cinny connects your device to the Matrix server you choose, called your homeserver. The Cinny team does not collect your conversations or track how you use the app. We do not sell personal information or use it for advertising.</p>
+    <nav aria-label="Privacy topics">
+      <a href="#matrix">Matrix data</a>
+      <a href="#device">On your device</a>
+      <a href="#services">Other services</a>
+      <a href="#choices">Your choices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <h2 id="matrix">What your Matrix server receives</h2>
+    <p>When you register or sign in, Cinny sends the details you enter to your homeserver or its sign-in provider. These can include a username, password or email address. If your server requires a CAPTCHA, the verification provider, such as Google reCAPTCHA, may receive browser and network information.</p>
+    <p>Cinny uses your Matrix ID, device ID and session tokens to stay connected. Your server receives your IP address and processes profile details, room memberships, messages, reactions, files and activity such as typing and read receipts. It uses this information to deliver messages, sync devices and manage your account. If you report abuse, your server receives the report and any explanation you submit.</p>
+    <p>Matrix servers share room events with other participating servers, which may be in different countries. Room members can save or share what they see. Content in public rooms may be accessible to anyone. Check your homeserver's privacy policy for its data practices and retention periods.</p>
+
+    <h2>What encryption protects</h2>
+    <p>In end-to-end encrypted rooms, Cinny encrypts messages and supported attachments on your device. Devices with the room keys can read them. Servers still process information such as room membership, sender IDs and timestamps. In unencrypted rooms, participating servers can also read message content.</p>
+    <p>Link previews send the URL to your homeserver, which may contact the linked site. Previews in encrypted rooms are off by default. If you enable them, your server can see the URL even when the message is encrypted.</p>
+
+    <h2 id="device">Data on your device</h2>
+    <p>Cinny uses browser storage or the desktop app’s local profile to keep session tokens, encryption keys, cached conversations, media and preferences. These let you stay signed in, decrypt messages and load recent activity. Protect access to your device and browser profile. Room encryption does not protect an unlocked session.</p>
+    <p>Session data can remain between launches. Signing out removes the selected account’s session and local message and encryption databases. Some preferences, caches and downloaded files may remain. If you enable key backup, your homeserver stores an encrypted copy of backed-up room keys.</p>
+    <p>Desktop notifications can show unread message and invitation counts on your screen. If you turn on email notifications, your homeserver can send alerts to the email address on your account. If you keep Cinny running in the system tray, it can continue syncing and showing notifications after you close the window.</p>
+
+    <h2>Calls, screen sharing and files</h2>
+    <p>Cinny uses embedded Element Call for voice and video calls. It uses your server address, room ID, Matrix ID and device ID to connect you. Call servers and relays may receive your IP address, participant identifiers and connection information, and carry audio, video or shared screen content to other participants.</p>
+    <p>You can deny camera or microphone access, mute audio, disable video or leave the call. Screen sharing can expose everything visible in the selected window or screen. On Windows, sharing system audio can include sound from other apps. Stop sharing to end the stream. Files you attach are uploaded to your homeserver for sharing with recipients.</p>
+
+    <h2 id="services">Hosting, updates and external services</h2>
+    <ul>
+      <li><strong>Web hosting.</strong> <a href="https://www.netlify.com/privacy/">Netlify</a> hosts app.cinny.in. Loading the web app sends Netlify your IP address, browser information and requested URLs. A single sign-on redirect may include a temporary login token. When you join a call on the web, the embedded call page URL can include your server address and Matrix, device and room IDs. Netlify may keep request logs for delivery and security. If you use a self-hosted copy, check with its operator about logging and any changes to Cinny.</li>
+      <li><strong>Updates.</strong> Desktop versions with Cinny’s updater contact <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> at startup to check for updates. GitHub and its download providers receive network information such as your IP address and the files requested. You choose whether to download an update. Microsoft Store and Mac App Store installations receive updates through the respective store. Package managers handle updates for managed installations.</li>
+      <li><strong>Other connections.</strong> Looking up a server, browsing a room directory or opening a link may contact another service. That service can receive your IP address and the request you make. Its privacy policy governs its records.</li>
+    </ul>
+
+    <h2 id="choices">Your choices and deletion requests</h2>
+    <ul>
+      <li>Review your profile and sign-in sessions in Settings. Under General, you can hide typing and read receipts, change URL previews and disable automatic media loading.</li>
+      <li>Use Cinny, browser or operating system settings to control notifications and device permissions. You can withdraw camera or microphone access in your browser or operating system.</li>
+      <li>Before signing out or clearing local data, make sure you can recover your encryption keys. To remove remaining data, clear site data in your browser or remove the desktop app’s local profile after quitting. Delete downloaded files separately.</li>
+      <li>For a copy of your account data, corrections or account deletion, use your homeserver’s account tools or contact its operator. Signing out or uninstalling Cinny leaves your server account active. Removing a message or account cannot guarantee deletion of copies held by recipients, other servers or backups.</li>
+    </ul>
+
+    <h2 id="contact">Contact the Cinny team</h2>
+    <p>For privacy questions or requests to access, correct or delete information held by the Cinny team, email <a href="mailto:cinnyapp@gmail.com">cinnyapp@gmail.com</a>. We use the address and details you send to respond to your request and keep correspondence for as long as needed to handle it. Never send passwords, session tokens, encryption keys or recovery codes.</p>
+    <p>We will post changes to this policy here and update the date above.</p>
+  </main>
+
+  <footer>
+    <span>Cinny team</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
